@@ -5,6 +5,10 @@ const el = document.getElementById("root");
 const root = createRoot(el);
 
 function Main() {
-  return <Title />;
+  return (
+<div style={{height: "100vh", display: "flex", justifyContent: "center", alignItems: "center"}}>
+    <Title />;
+</div>
+  ) 
 }
 root.render(<Main />);

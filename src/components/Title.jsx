@@ -2,6 +2,6 @@ import React from 'react'
 
 export default function Title() {
   return (
-    <h1>MUHAMMAD GHIFAR RAMDHANI</h1>
+    <h1 style={{color: "red"}} >MUHAMMAD GHIFAR RAMDHANI</h1>
   )
 }
